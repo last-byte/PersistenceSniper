@@ -52,3 +52,8 @@ I'd also like to give credits to my fellow mates at [@APTortellini](https://aptw
 
 ## License
 This project is under the [Commons Clause version of the MIT License](https://github.com/last-byte/PersistenceSniper/blob/main/LICENSE) license. TL;DR: you can copy, modify, distribute and perform the work for whatever reason, __excluding__ commercial purposes, all without asking permission.
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — protect PowerShell you distribute to customers (hunting persistence; complements vendor hardening).
+
